@@ -1,0 +1,1 @@
+* MicroOLEDPixelTest.py - Micropython test of SH1106 screen & built in neopixel (requires SH1106 library installed - https://github.com/robert-hh/SH1106) - https://github.com/skickar/WiFiNugget/blob/main/MicroOLEDPixelTest.py
