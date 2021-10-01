@@ -1,0 +1,1 @@
+To assemble the Wi-Fi Nugget, make sure to read and follow the instructions on the silkscreen!
