@@ -9,3 +9,10 @@ If you're assembling a Wi-Fi Nugget for the first time, be sure to pay careful a
 Once your Wi-Fi Nugget is assembled, make sure you have a micro USB cable that supports data. If you're using Windows, you may need to install a driver to see the Wi-Fi Nugget appear on your serial port when it's plugged in.
 
 To flash code to your Wi-Fi Nugget, follow the [flashing guide](https://github.com/skickar/WiFiNugget/wiki/WiFi-Nugget-Flashing-Guide) to write programs to the Wi-Fi Nugget.
+
+You can choose to write the following types of code to the Wi-Fi Nugget:
+
+* [Arduino Code](https://github.com/skickar/WiFiNugget/wiki/Arduino-Code)
+* [MicroPython Code](https://github.com/skickar/WiFiNugget/wiki/MicroPython-Code)
+* [CircuitPython Code (ESP32S2 Nugget Only)](https://github.com/skickar/WiFiNugget/wiki/CircuitPython-Code)
+* [Precompiled Binaries](https://github.com/skickar/WiFiNugget/wiki/Precompiled-Binaries)
