@@ -1,4 +1,4 @@
-Welcome to the WiFiNugget wiki!
+Welcome to the WiFi Nugget wiki!
 
 ![](https://cdn.shopify.com/s/files/1/2779/8142/products/brightnug_1024x1024.png?v=1633047837)
 
