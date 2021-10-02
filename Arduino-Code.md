@@ -1,4 +1,4 @@
-To get started with Arduino IDE, download and install the Arduino IDE. 
+To get started with Arduino IDE, [download and install Arduino IDE](https://www.arduino.cc/en/Main/Software). 
 
 Once you've done that, you'll need to click on the "Arduino" or "File" drop-down menu, then select "Preferences" from the menu that appears.
 
