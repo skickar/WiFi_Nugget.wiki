@@ -1,4 +1,8 @@
-After plugging in the Wi-Fi Nugget, you should be able to locate it on Windows, MacOS, and Linux by searching for a new device connected to your computer's USB serial port.
+After plugging in the ESP8266 Wi-Fi Nugget, you should be able to locate it on Windows, MacOS, and Linux by searching for a new device connected to your computer's USB serial port.
+
+On MacOS in terminal: ls /dev/cu*
+On Linux in terminal: ls /dev/ttyUSB*
+On Windows, open the device manager and look for the serial port the device is attached to
 
 To flash new sketches to the Wi-Fi Nugget, you'll need to use Esptool, a Python-based command line tool documented here: https://github.com/espressif/esptool
 
