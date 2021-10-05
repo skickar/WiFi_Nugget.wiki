@@ -1,6 +1,8 @@
 ### Flashing via browser
 
-First, download the Google Chrome browser. Plug in your Wi-Fi Nugget, and then navigate to the following website:
+First, download the [Google Chrome browser](https://www.google.com/chrome/). 
+
+Plug in your Wi-Fi Nugget, and then navigate to the following website in Chrome:
 [https://adafruit.github.io/Adafruit_WebSerial_ESPTool/](https://adafruit.github.io/Adafruit_WebSerial_ESPTool/)
 
 ![Select the nugget](https://i.imgur.com/DJBVnBA.png)
