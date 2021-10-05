@@ -21,7 +21,9 @@ Next, click "Erase" to clear the flash memory on your Nugget. You should see the
 
 ![Press erase to flash the nugget](https://i.imgur.com/QsFPsaq.png)
 
-Next, click "Choose a file" and select the .BIN file you want to upload. Set the flash offset to **0x000** and then click "Program" 
+Next, click "Choose a file" and select the .BIN file you want to upload. You can download .BIN files from the [Wi-Fi Nugget repository](https://github.com/skickar/WiFiNugget). 
+
+Set the flash offset to **0x000** and then click "Program" 
 
 ![Set the flash offset and then hit program](https://i.imgur.com/zwEiEJL.png)
 
