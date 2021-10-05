@@ -34,9 +34,15 @@ When your board is done flashing, you should see the following output:
 `Took 82863ms to write 837264 bytes`
 `To run the new firmware, please reset your device.`
 
-Unplug your Wi-Fi Nugget and then plug it back in. The new firmware should be loaded.
+Unplug your Wi-Fi Nugget and then plug it back in. The new firmware should be loaded and ready to use!
+
+
+
+
 
 ### Flashing via command line
+
+Flashing via command line requires more steps but is faster and more reliable. To do so, make sure Python3 is installed on your computer and you know how to find the location of a serial device (see below).
 
 After plugging in the ESP8266 Wi-Fi Nugget, you should be able to locate it on Windows, MacOS, and Linux by searching for a new device connected to your computer's USB serial port.
 
