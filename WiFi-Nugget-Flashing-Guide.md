@@ -5,11 +5,9 @@ First, download the [Google Chrome browser](https://www.google.com/chrome/).
 Plug in your Wi-Fi Nugget, and then navigate to the following website in Chrome:
 [https://adafruit.github.io/Adafruit_WebSerial_ESPTool/](https://adafruit.github.io/Adafruit_WebSerial_ESPTool/)
 
-![Select the nugget](https://i.imgur.com/DJBVnBA.png)
-
 Set the baud rate to 115200 from the drop-down menu, and then select "Connect" and select the connected Nugget.
 
-![Press erase to flash the nugget](https://i.imgur.com/QsFPsaq.png)
+![Select the nugget](https://i.imgur.com/DJBVnBA.png)
 
 Next, click "Erase" to clear the flash memory on your Nugget. You should see the following output:
 
@@ -18,6 +16,8 @@ Next, click "Erase" to clear the flash memory on your Nugget. You should see the
 `Stub is now running...`
 `Erasing flash memory. Please wait...`
 `Finished. Took 8838ms to erase.`
+
+![Press erase to flash the nugget](https://i.imgur.com/QsFPsaq.png)
 
 Next, click "Choose a file" and select the .BIN file you want to upload. Set the flash offset to **0x000** and then click "Program" 
 
@@ -30,7 +30,7 @@ When your board is done flashing, you should see the following output:
 `Took 82863ms to write 837264 bytes`
 `To run the new firmware, please reset your device.`
 
-
+Unplug your Wi-Fi Nugget and then plug it back in. The new firmware should be loaded.
 
 ### Flashing via command line
 
