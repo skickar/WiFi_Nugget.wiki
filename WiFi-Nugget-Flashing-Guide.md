@@ -1,3 +1,37 @@
+### Flashing via browser
+
+First, download the Google Chrome browser. Plug in your Wi-Fi Nugget, and then navigate to the following website:
+[https://adafruit.github.io/Adafruit_WebSerial_ESPTool/](https://adafruit.github.io/Adafruit_WebSerial_ESPTool/)
+
+![Select the nugget](https://i.imgur.com/DJBVnBA.png)
+
+Set the baud rate to 115200 from the drop-down menu, and then select "Connect" and select the connected Nugget.
+
+![Press erase to flash the nugget](https://i.imgur.com/QsFPsaq.png)
+
+Next, click "Erase" to clear the flash memory on your Nugget. You should see the following output:
+
+`Uploading stub...`
+`Running stub...`
+`Stub is now running...`
+`Erasing flash memory. Please wait...`
+`Finished. Took 8838ms to erase.`
+
+Next, click "Choose a file" and select the .BIN file you want to upload. Set the flash offset to **0x000** and then click "Program" 
+
+![Set the flash offset and then hit program](https://i.imgur.com/zwEiEJL.png)
+
+When your board is done flashing, you should see the following output:
+
+`Writing data with filesize: 837264`
+`Erase size 837264, blocks 52, block size 16384, offset 0x0000, encrypted no`
+`Took 82863ms to write 837264 bytes`
+`To run the new firmware, please reset your device.`
+
+
+
+### Flashing via command line
+
 After plugging in the ESP8266 Wi-Fi Nugget, you should be able to locate it on Windows, MacOS, and Linux by searching for a new device connected to your computer's USB serial port.
 
 On MacOS in terminal: ls /dev/cu*
