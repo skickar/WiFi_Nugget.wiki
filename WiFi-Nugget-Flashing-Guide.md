@@ -6,6 +6,7 @@ Plug in your Wi-Fi Nugget, and then navigate to the following website in Chrome:
 [https://adafruit.github.io/Adafruit_WebSerial_ESPTool/](https://adafruit.github.io/Adafruit_WebSerial_ESPTool/)
 
 Set the baud rate to 115200 from the drop-down menu, and then select "Connect" and select the connected Nugget.
+
 If you don't see your Nugget listed, check your USB cable to make sure it supports data. If you're on Windows, you may need to install the [CH340 serial driver](https://docs.wemos.cc/en/latest/ch340_driver.html) to communicate with the Nugget. 
 
 ![Select the nugget](https://i.imgur.com/DJBVnBA.png)
